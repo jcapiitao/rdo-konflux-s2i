@@ -1552,9 +1552,9 @@ pyroute2==0.7.12 \
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
     #   ovn-bgp-agent
-pysaml2==7.5.0 \
-    --hash=sha256:bc6627cc344476a83c757f440a73fda1369f13b6fda1b4e16bca63ffbabb5318 \
-    --hash=sha256:f36871d4e5ee857c6b85532e942550d2cf90ea4ee943d75eb681044bbc4f54f7
+pysaml2==7.5.2 \
+    --hash=sha256:529fd58107c49a9fd0e98fe545094072262d6533c6acf1124102eab170797de2 \
+    --hash=sha256:6f7dc0cc3a72772821ebc92e7ee8df213945f8f9be766c647fb026eba4ca90fe
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   keystone
