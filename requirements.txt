@@ -1324,8 +1324,8 @@ ovn-bgp-agent==3.0.0 \
     --hash=sha256:bac76e4e175cb9c4a06cc4284f8fb546d1de41a373cd77f6d2a8917f19672707 \
     --hash=sha256:bed7a4a027fa4dbbcf07593ea3e55dd85eef24f5925bf26a54bd34b79c25911a
     # via -r requirements.in
-ovs==3.4.1 \
-    --hash=sha256:6c176b1bd09cf0ba88f35e6e6b973a4dfca9da4d36fdb02663f03349a4daddbe
+ovs==3.5.0 \
+    --hash=sha256:83fa9f6f5de80e080660f547f42e0d740cdac64161927e88c1a242315bbeb423
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   os-ken
