@@ -1087,7 +1087,7 @@ osc-lib==3.2.0 \
     #   python-observabilityclient
     #   python-octaviaclient
     #   python-openstackclient
-oslo-cache==3.9.0 \
+oslo-cache==3.10.1 \
     --hash=sha256:1d5abbd17da6c73597c4959fcdadc346b2ef90d4a975acba9a9716b2288bbfe7 \
     --hash=sha256:c2fb2e7d64cc16622ba165288b0f7b27f78af0294cf33e883c7cdcec515d408b
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.cache==3.10.1 \
+    --hash=sha256:8ea9d224ea999eb39705305d4012d93db791e68c91fac0970dc8778a545013ae \
+    --hash=sha256:cb8203f1d40ac3d4fc3d0dcee0faafccf6987cba48ff0dde912fce8d9eff1c71
