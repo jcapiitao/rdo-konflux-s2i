@@ -1055,9 +1055,9 @@ os-client-config==2.1.0 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   python-neutronclient
-os-ken==2.11.2 \
-    --hash=sha256:cc6076fbcdce5426cd04494e1e05626784825e5fdec4ba75795ae80de1242320 \
-    --hash=sha256:efbc2273ba0c9f728599c1d78c189b62cd3f9c65e5acca1675f0ebcc42ea4bef
+os-ken==3.0.0 \
+    --hash=sha256:3b72540eeff49f1499a562ad7390cfb89ca9cc0fc623a1cc051ae917d68489ba \
+    --hash=sha256:c35a4d069a6ccfdc16f559f9ec278f69da027390e8455eec414e01ba347734cd
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   neutron-lib
