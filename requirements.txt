@@ -639,9 +639,9 @@ keystoneauth1==5.8.0 \
     #   python-novaclient
     #   python-observabilityclient
     #   python-octaviaclient
-keystonemiddleware==10.8.0 \
-    --hash=sha256:a15e55c72dad608466f7a9ad10c58b118216b0c397d402517ad26f3d4e11b0a4 \
-    --hash=sha256:a82b0c51b5eb8807f5d896c796c77ed1677129b2e8c81961ef0e98a9a1c7c2b8
+keystonemiddleware==10.9.0 \
+    --hash=sha256:a92f3a3ac7d0a82a884d9041e025c743bd023df50dffe1c7995c5ff8d5d62b08 \
+    --hash=sha256:e24d286bf26bcb75fa91af0a40c8e2cb8f113a357e185c6cb7e8ef96ef0db67b
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   keystone
