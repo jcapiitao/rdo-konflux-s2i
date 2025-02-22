@@ -1206,7 +1206,7 @@ oslo-messaging==15.0.0 \
     #   keystone
     #   neutron-lib
     #   oslo-versionedobjects
-oslo-metrics==0.10.0 \
+oslo-metrics==0.11.0 \
     --hash=sha256:5a8610820ce7be68f5b854f596a5c444cfdefb486b848106e70e3a4358eda091 \
     --hash=sha256:c587b5d79a608adcb1afbb9beee0b904d98bbefa60f28a372f3730791d736328
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.metrics==0.11.0 \
+    --hash=sha256:7afedc47f18b384ab232f7a65145d4acbd510617fc79a40c492e85eaafaf6f6b \
+    --hash=sha256:bb78beefdf5e1b9b32aefcd33937978ba4a301172a3c5349a02441b5eaf8891d
