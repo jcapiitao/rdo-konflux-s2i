@@ -1622,9 +1622,9 @@ python-ldap==3.4.4 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   ldappool
-python-manilaclient==5.1.0 \
-    --hash=sha256:2afdf111807aa6bce51144f321b90b63ae7897d37c19bdd8b05a90453299a48f \
-    --hash=sha256:5e23f8f5936008643e9aa6c44136da7b408f2179eaa035845593769ad7d5a269
+python-manilaclient==5.2.0 \
+    --hash=sha256:6e49c3d4c4c3492edee12914a9ffb26a3e7b3dd49fcc60f2dcdbfea624082e58 \
+    --hash=sha256:a7412707d507226d8f68cc1f4f512ddb2cf6d1a4e023cb96faeb4d3170dca6b5
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
