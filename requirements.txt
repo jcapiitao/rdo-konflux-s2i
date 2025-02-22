@@ -1027,9 +1027,9 @@ netifaces==0.11.0 \
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
     #   openstacksdk
-neutron-lib==3.16.0 \
-    --hash=sha256:09c2efcb306d88a12c799abff2a2598993e5862cc0d153b17021c5240b69eed2 \
-    --hash=sha256:76fa92a897d1ff3c31399440d4fe0048fa60fa15d3457d060377422300cffd92
+neutron-lib==3.18.1 \
+    --hash=sha256:25f7c8c765fe9e8b410a6181160e3985b5d400ed08541528fab1df2a50edd27b \
+    --hash=sha256:f448ebab1900fc12de6242382d94a4c12ccab2945a691f8770b6b317f1e3d920
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   ovn-bgp-agent
