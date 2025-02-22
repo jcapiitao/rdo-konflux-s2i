@@ -1487,9 +1487,9 @@ pyasn1-modules==0.4.1 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   python-ldap
-pycadf==4.0.0 \
-    --hash=sha256:0ddc61f8cffeca51436f070dc498ae780052cde85ae4c7d4b644f0a060e56e6f \
-    --hash=sha256:28cfcb7a4f600c656729d5c0f45d0e1a4b2fec27132e1b0300a95069e11eff79
+pycadf==4.0.1 \
+    --hash=sha256:b015f1e4cfb6bd968bb8e23f903593328f0d82e1922902447197f4862f259d2f \
+    --hash=sha256:eb15577f6771392fa285ec0b2996434b1a91e91e347659878817927b92dbad0f
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   keystone
