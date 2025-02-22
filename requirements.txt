@@ -1094,7 +1094,7 @@ oslo-cache==3.9.0 \
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   keystone
     #   keystonemiddleware
-oslo-concurrency==6.2.0 \
+oslo-concurrency==7.1.0 \
     --hash=sha256:ab9d79935119e2bcb0edeb7f8587236af7844244ab87153720b8ca8437d1be02 \
     --hash=sha256:fd16f5701d84d767f3d78dcf7f088654fd075f691f1983f224b0db78952dff97
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.concurrency==7.1.0 \
+    --hash=sha256:0c2f74eddbbddb06dfa993c5117b069a4279ca26371b1d4a4be2de97d337ea74 \
+    --hash=sha256:df8a877f8002b07d69f1d0e70dbcef4920d39249aaa62e478fad216b3dd414cb
