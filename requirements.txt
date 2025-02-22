@@ -1227,7 +1227,7 @@ oslo-policy==4.5.0 \
     #   keystone
     #   neutron-lib
     #   oslo-upgradecheck
-oslo-privsep==3.5.0 \
+oslo-privsep==3.6.0 \
     --hash=sha256:62cfcf6b2f1cb62dcaae1a4d606c1a4bc268225da6c39860a0b3c6870028be69 \
     --hash=sha256:b42e48b3ff60b8ea4aacc4dea446155352efe6c18cb8a5e6518f35364b017e57
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.privsep==3.6.0 \
+    --hash=sha256:8512c3075faf8d688e46547eb57f9e9ead366ab827b6cba1e50e46316ed6e99e \
+    --hash=sha256:ed68d66b4ad9873ed1df58f0491e4d6c72475ebf1813c93ac0f727e9e73a4e96
