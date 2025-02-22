@@ -1105,7 +1105,7 @@ oslo-concurrency==6.2.0 \
     #   oslo-versionedobjects
     #   osprofiler
     #   ovn-bgp-agent
-oslo-config==9.7.0 \
+oslo-config==9.7.1 \
     --hash=sha256:b371ebf3f9a63e92b81d5c72b84d2f96f40553532699c68e1c5cd8ca9eca088b \
     --hash=sha256:fd30815468527406d78fee35ce2a265c84e8b5b8cd6ef15b619ac8a62a27bcda
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.config==9.7.1 \
+    --hash=sha256:21364136c3eeb97a453fd4df5e79d1b042592ad4d83429461247bcdb0beebb1e \
+    --hash=sha256:5558b34bcc2b52f2208e80fcad955a4f7b2c41bb245b6451d43a621ad1263bbd
