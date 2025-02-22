@@ -1068,9 +1068,9 @@ os-service-types==1.7.0 \
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   keystoneauth1
     #   openstacksdk
-os-traits==3.2.0 \
-    --hash=sha256:278823bdf74db10ccf1db6b37a4d7da31a47955f3f11f5358426b83dac1a9d17 \
-    --hash=sha256:355af7728c4dcfc5ace0dd835445fde2bf76f2993b0c6cb1cbb4bf7389830015
+os-traits==3.3.0 \
+    --hash=sha256:0126138ca59b24261531fca895a2dff53e1cfb9d28c14de8aaef68db259d149f \
+    --hash=sha256:20150e406fa693a23d1fb1c518d1b2a12f4957c2561abc22f733ad5d3c6b78e1
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   neutron-lib
