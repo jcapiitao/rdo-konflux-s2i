@@ -1268,7 +1268,7 @@ oslo-service==3.6.0 \
     #   neutron-lib
     #   oslo-messaging
     #   ovn-bgp-agent
-oslo-upgradecheck==2.4.0 \
+oslo-upgradecheck==2.5.0 \
     --hash=sha256:8689efb3b2d3f4df1c1b233de6f6cea8f89d22c611f9f083d9b59f88aa051173 \
     --hash=sha256:ab79191e74b2ae86c3b8a8f49ab49fc0e4989ecde4ad4ef4d4d5e24e956b7993
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.upgradecheck==2.5.0 \
+    --hash=sha256:a7c3ae0290f45aa6a7f61cd2a73606f3b608e6068b56a79f0b65244330f5b8f4 \
+    --hash=sha256:ce1d953ae861f09f04d737ae0e9e113b94c332656eb7a0dd49d9467a0252e3f1
