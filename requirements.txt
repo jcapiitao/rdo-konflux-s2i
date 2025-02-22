@@ -620,9 +620,9 @@ keystone==26.0.0 \
     --hash=sha256:5b252b0991bc91cf5a0df8c68d476555a8cd6369b80832c9469c23730cb60861 \
     --hash=sha256:75416c2b0bb5ec2ede16cbc632e440f95b1ded4fdb06f8b166ba25c171afd7e9
     # via -r requirements.in
-keystoneauth1==5.8.0 \
-    --hash=sha256:3157c212e121164de64d63e5ef7e1daad2bd3649a68de1e971b76877019ef1c4 \
-    --hash=sha256:e69dff80c509ab64d4de4494658d914e81f26af720828dc584ceee74ecd666d9
+keystoneauth1==5.10.0 \
+    --hash=sha256:34b870dbbcf806cdb5aec98483b62820a6568d364eca7b1174ca6a8b5a9c77ed \
+    --hash=sha256:fd634febb02708d7ab520495168009f1e119cbda96d3478e66a7d9b5b0146f5d
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   keystonemiddleware
