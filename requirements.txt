@@ -1180,7 +1180,7 @@ oslo-i18n==6.5.0 \
     #   python-neutronclient
     #   python-novaclient
     #   python-openstackclient
-oslo-log==6.2.0 \
+oslo-log==7.1.0 \
     --hash=sha256:116cb325941242cafd2f0d7797685428c041f2c2580806052b16bd2a71dc38e8 \
     --hash=sha256:2b151d9c3f2b2ecc12c06d0fb7dbf2e9047afdaec3644827fa1e10b354369563
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.log==7.1.0 \
+    --hash=sha256:9a2b3c18be6f59152dfe25f34deabe71343db7fb8248a633967fb6a04707629d \
+    --hash=sha256:a1e7915908294fb17d3b267cc256cd501f23d741704fb72be6bb0f8fdbcc2906
