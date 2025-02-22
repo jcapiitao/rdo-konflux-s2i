@@ -1212,7 +1212,7 @@ oslo-metrics==0.10.0 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   oslo-messaging
-oslo-middleware==6.3.0 \
+oslo-middleware==6.3.1 \
     --hash=sha256:675923a83871547222cba1c2e3c2cfc33205dbbe6e255ca474486dfbb3c22377 \
     --hash=sha256:a2e0f1bc22dfe5358f8ec735c659d4f57b4ed646ad5c37505f295510aeb873df
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.middleware==6.3.1 \
+    --hash=sha256:353b9e927c7c4e6ba6689e4a62f8462d9d0e8cf343dd8d514c887d7b0d075ede \
+    --hash=sha256:a986145046e426bd7f84110a9860629fdd3d1b72bfc5c7e35f25b6be2e502566
