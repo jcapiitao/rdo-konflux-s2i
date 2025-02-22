@@ -1152,7 +1152,7 @@ oslo-db==17.0.0 \
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   keystone
     #   neutron-lib
-oslo-i18n==6.5.0 \
+oslo-i18n==6.5.1 \
     --hash=sha256:41e54addeb215bd70c5c76bcdd93f93dc563d11c51117531025f2d02a9d8f80d \
     --hash=sha256:9393bcae92eadc5f771132d1c6ab239b19896ff6d885e3afc21a9faa4de924d3
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.i18n==6.5.1 \
+    --hash=sha256:e62daf58bd0b70a736d6bbf719364f9974bb30fac517dc19817839667101c4e7 \
+    --hash=sha256:ea856a70c5af7c76efb6590994231289deabe23be8477159d37901cef33b109d
