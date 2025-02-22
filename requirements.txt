@@ -1198,7 +1198,7 @@ oslo-log==6.2.0 \
     #   ovn-bgp-agent
     #   python-manilaclient
     #   python-neutronclient
-oslo-messaging==15.0.0 \
+oslo-messaging==16.1.0 \
     --hash=sha256:644e3dce7699cb8999641791e62b88c7a2abdaec2be453cd56b5ac99a8d2b671 \
     --hash=sha256:76035bbd516dad801c460ffadea774386daeafaf53aec3dcf648233229f2d271
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.messaging==16.1.0 \
+    --hash=sha256:4b94fbd744fbdd8ac20c6f7741e592d1b87d4f98e4c49bb95e1f9803a76ef32b \
+    --hash=sha256:bc55d14585eaa65fdba0305e5816b88cd2e48b833a8c9a4b1e5f20f38c150cc4
