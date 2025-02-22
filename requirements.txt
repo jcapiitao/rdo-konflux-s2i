@@ -1239,7 +1239,7 @@ oslo-rootwrap==7.4.0 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   ovn-bgp-agent
-oslo-serialization==5.6.0 \
+oslo-serialization==5.7.0 \
     --hash=sha256:4c7d4e12da853cc4f04b9123041134e886e8c9ff57ab57c1962d3ad4a87b7f7c \
     --hash=sha256:a30c30009db5ea8da5da31a4ac6d75256dcb719f48abc3132c36196eb5bb3821
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.serialization==5.7.0 \
+    --hash=sha256:b04e1c2cfc4832c6222c580295fda31b7c42e207b456f61bf0f2c97b67cfde2b \
+    --hash=sha256:bdc4d3dd97b80639b3505e46d9aa439fc95028814177f30b91743e81366c3be7
