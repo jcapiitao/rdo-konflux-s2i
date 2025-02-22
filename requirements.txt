@@ -1635,9 +1635,9 @@ python-neutronclient==11.3.1 \
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
     #   python-octaviaclient
-python-novaclient==18.7.0 \
-    --hash=sha256:4e9f1ff681a635168c7635b1facce369d9117b60400ea03a5b58487880670553 \
-    --hash=sha256:94cad0f0f4c161ced52a5ecd85d134fd673b997da7194a031c0ca69344340b0d
+python-novaclient==18.8.0 \
+    --hash=sha256:66d0d81dee69bdc6937cca3b878261f1834959c607891527a78927a01cea8800 \
+    --hash=sha256:c23ea52f2009711cf3eb6105110eb4ffbf263d5d68366b2d43c3e5d17335de6f
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
