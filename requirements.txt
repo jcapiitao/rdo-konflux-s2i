@@ -1307,7 +1307,7 @@ oslo-utils==8.0.0 \
     #   python-neutronclient
     #   python-novaclient
     #   python-octaviaclient
-oslo-versionedobjects==3.5.0 \
+oslo-versionedobjects==3.6.0 \
     --hash=sha256:42e4ac61c8c3131d862e3283f2b3fd98a6cc04320a34214b34a1d1a4128a01b0 \
     --hash=sha256:d1b6ebbbf419709a243d5fdb7a85e11d0aedd6e348f1665a8f9242dcc3cc385e
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.versionedobjects==3.6.0 \
+    --hash=sha256:0776b499376bda0acf4b58b33f380739bda3f21503531b1a2115308ebca2a4cc \
+    --hash=sha256:6bebe64a4cd004c97f6d7e1c26861dc735e0b6d22073b8db6bcba98495f11e24
