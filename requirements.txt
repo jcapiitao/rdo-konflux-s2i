@@ -1039,9 +1039,9 @@ oauthlib==3.2.2 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   keystone
-openstacksdk==4.1.0 \
-    --hash=sha256:ccac9b158e3d36b959a3bdce71bd4f883d7758fef6856841c855ff2b22c941ea \
-    --hash=sha256:e6821bd6f923fe6311948d1d2c01c0a11a62e8b6bcf3d11c2a18acafc8ab6311
+openstacksdk==4.3.0 \
+    --hash=sha256:157b2731b5e3b76db803be3e6ee511815a77d83e7d34da0acbf2248114bdc3be \
+    --hash=sha256:e8d211b12a81a9e76371ae4eddca97561ea1fdb50479f077400cf4472d2ad89c
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   os-client-config
