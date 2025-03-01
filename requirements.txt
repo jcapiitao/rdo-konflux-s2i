@@ -1647,9 +1647,9 @@ python-observabilityclient==0.3.0 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
-python-octaviaclient==3.9.0 \
-    --hash=sha256:05388245bcd26693046e809ac375917fceb7824407b6822047fd3c4cd3fa8952 \
-    --hash=sha256:71745e3887e00b9171e604f4bc5fe957b43012e0b661f9d6e0e13e9bb9eaaf6d
+python-octaviaclient==3.10.0 \
+    --hash=sha256:db2667b8f7611b27c48d2e5b2d76d18e197fbfe990cb2cd896fde06f3b4d6228 \
+    --hash=sha256:db307b4149ffaae43b023abd956498ab2da853a83777dfb9b6988cc83591c8c4
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
