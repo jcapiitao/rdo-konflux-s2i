@@ -1641,9 +1641,9 @@ python-novaclient==18.7.0 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
-python-observabilityclient==0.3.0 \
-    --hash=sha256:2e564afee05cc25d8e5949d80dc50fed27bbff73ab11f161fbdbe6da540346d9 \
-    --hash=sha256:3c770d1c9e51a7b9bdb1fb69ed1c28880dd4c8b05e4719722da8c41973459383
+python-observabilityclient==0.4.0 \
+    --hash=sha256:0298e3894acdd8c77093556d00f0ccab96763c17bf67a97a643063b3466452c5 \
+    --hash=sha256:8c3abd0a1e9e7c184fcfad1bd8e63d18ba20fc4f9d8f1023363e3c3e379ab151
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
