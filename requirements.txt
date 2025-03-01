@@ -1564,9 +1564,9 @@ pyspnego[kerberos]==0.11.2 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   requests-kerberos
-python-barbicanclient==7.0.0 \
-    --hash=sha256:316af38a76d65a4af9135c700a7f3a46e2a5ab0485e93969687f6b62317295c7 \
-    --hash=sha256:fea5c9dbcdf3ca2ad2c4abf7472a4cdd36123b5121ee267e09f332c8c1a680e6
+python-barbicanclient==7.1.0 \
+    --hash=sha256:1394b72a7a2c46378d78a7f3a3c8fbec5fe7f8598ae5ead47522afd8ffdb1696 \
+    --hash=sha256:161be047a4b8eded0e8c21585af5e3d0d0ff46137632d1bb535aed360367fc91
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
