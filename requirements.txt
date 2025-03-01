@@ -281,9 +281,9 @@ click==8.1.7 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   flask
-cliff==4.8.0 \
-    --hash=sha256:23eff502e603cf0aa841eaea6662a42cd3064169162b3e596b20226400e34dfd \
-    --hash=sha256:31d761e73920f3260a40f52ba629d7beef6a631b9ad2d039dd4b9fc738760de4
+cliff==4.9.1 \
+    --hash=sha256:3e5861dcc56164b7c0aef2dae166b537c2dc11c9df785f74f54bdff16971fb1e \
+    --hash=sha256:5b392198293c0b9225d459be8ba710cf8248f1ee33006bdeb3d92fb0012592b4
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   osc-lib
