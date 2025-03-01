@@ -430,9 +430,9 @@ flit-core==3.10.1 \
     --hash=sha256:66e5b87874a0d6e39691f0e22f09306736b633548670ad3c09ec9db03c5662f7 \
     --hash=sha256:cb31a76e8b31ad3351bb89e531f64ef2b05d1e65bd939183250bf81ddf4922a8
     # via -r requirements.in
-futurist==3.0.0 \
-    --hash=sha256:6422011792414c39228e114bec5494303aaf06dcd335e4f8dd4f907f78a41f79 \
-    --hash=sha256:645565803423c907557d59f82b2e7f33d87fd483316414466d059a0fa5aa5fc9
+futurist==3.1.0 \
+    --hash=sha256:15242c8b2639f58021e34af0c81c8fb20a6f653e0f2de45ff569b9f96138449e \
+    --hash=sha256:a0733cd6f8ba8e173913336527a82843118980c19959645252eed1d8682e9dc1
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   oslo-messaging
