@@ -1594,9 +1594,9 @@ python-designateclient==6.1.0 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
-python-glanceclient==4.7.0 \
-    --hash=sha256:b8d32e5c5d488d02a8d89a2017cfe9c008244429620e49563d3b9aca8be2f3e8 \
-    --hash=sha256:c19452ef12da3c484b69d22a888ce7a74910bdb8783bbe91248c60efa5378810
+python-glanceclient==4.8.0 \
+    --hash=sha256:11b5e6abae24f0536cce3d4cf432725f3a6ee9e9a38059201c9bc234f8460587 \
+    --hash=sha256:f85b6fc81f27b34da1c87484b3097659db0529abd1c67595d2f0fe7cb159036c
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
