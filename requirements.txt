@@ -1570,9 +1570,9 @@ python-barbicanclient==7.0.0 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
-python-cinderclient==9.6.0 \
-    --hash=sha256:3a8a3a3eded306fd3051797398556ca174c8ddb51f6f8c6d8d14fc83fa2f8d54 \
-    --hash=sha256:3fefde268252e52e30fe2773f658227a78c6dee378fcb132d31c86e6ec9ba238
+python-cinderclient==9.7.0 \
+    --hash=sha256:18c4501e549677984d85b0b10fd074efbd265e30add2a796d28176055a8d7dcf \
+    --hash=sha256:f82080b5f7af7fc97c2fda1baee802ad9206cbec0099736ee1b850083e098154
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
