@@ -1409,9 +1409,9 @@ pbr==6.1.0 \
     #   stevedore
     #   testresources
     #   testscenarios
-pecan==1.5.1 \
-    --hash=sha256:042c385edcba30a5e885ad2171af35418cda5e2af9b236386f4c72ba80a377f3 \
-    --hash=sha256:6063272d5f860773fbb4b4b2ae1b09da8c954062ef871150c06cfdb2391d9355
+pecan==1.6.0 \
+    --hash=sha256:5fd4469583eed2ded37b4d10a470e11a5de3f3c963dc87984e772e25c56fed3e \
+    --hash=sha256:f23e79b0a3bfc6bacef494b9aaeacc7f1896a55de00b2aae62372e6dcd371aeb
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   neutron-lib
