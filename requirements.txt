@@ -1320,9 +1320,9 @@ osprofiler==4.2.0 \
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   keystone
     #   neutron-lib
-ovn-bgp-agent==3.0.0 \
-    --hash=sha256:bac76e4e175cb9c4a06cc4284f8fb546d1de41a373cd77f6d2a8917f19672707 \
-    --hash=sha256:bed7a4a027fa4dbbcf07593ea3e55dd85eef24f5925bf26a54bd34b79c25911a
+ovn-bgp-agent==4.0.0 \
+    --hash=sha256:670f1e86deeb9172f091db39721ddcbb3b50cf9b676fa533dab551a86eb54916 \
+    --hash=sha256:ab0a8bf6eee4c1ba4975fd405b05442fcd1437df7136c20ee79da65e77347a80
     # via -r requirements.in
 ovs==3.4.1 \
     --hash=sha256:6c176b1bd09cf0ba88f35e6e6b973a4dfca9da4d36fdb02663f03349a4daddbe
