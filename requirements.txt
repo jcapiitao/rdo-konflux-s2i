@@ -616,9 +616,9 @@ jsonschema-specifications==2024.10.1 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   jsonschema
-keystone==26.0.0 \
-    --hash=sha256:5b252b0991bc91cf5a0df8c68d476555a8cd6369b80832c9469c23730cb60861 \
-    --hash=sha256:75416c2b0bb5ec2ede16cbc632e440f95b1ded4fdb06f8b166ba25c171afd7e9
+keystone==27.0.0 \
+    --hash=sha256:2048d05cc498db502302e56f63edfec46d5fb53514aa42ffb90a2cdc22676ca3 \
+    --hash=sha256:8f9462fcbe98e3d51e37f7e1823183fc44b04c3c4085892342957251c9064252
     # via -r requirements.in
 keystoneauth1==5.8.0 \
     --hash=sha256:3157c212e121164de64d63e5ef7e1daad2bd3649a68de1e971b76877019ef1c4 \
