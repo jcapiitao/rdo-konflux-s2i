@@ -1074,9 +1074,9 @@ os-traits==3.2.0 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   neutron-lib
-osc-lib==3.2.0 \
-    --hash=sha256:01c063f289c193a5e1867e5f557058ddd4222e6a56cefdc24ed5ed0a8a0951bd \
-    --hash=sha256:5f706be145daf0e58068e3763ec56bde2f43ed229a738628e4c0fb1defb4ed9e
+osc-lib==4.0.0 \
+    --hash=sha256:1dd15dd64c2b62101487a0f774821839df6b2baa5abc1a572c8e6c53314ee3e7 \
+    --hash=sha256:7980be4452a6458f3eeb2f09d9b92f4dcc56a2f9c0b28513c99017158f89dfc1
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   -r requirements.in
