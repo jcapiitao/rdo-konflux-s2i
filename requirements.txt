@@ -387,9 +387,9 @@ dogpile-cache==1.3.3 \
     #   openstacksdk
     #   oslo-cache
     #   python-ironicclient
-elementpath==4.6.0 \
-    --hash=sha256:ba46bf07f66774927727ade55022b6c435fac06b2523cb3cd7689a1884d33468 \
-    --hash=sha256:e578677f19ccc6ff374c4477c687c547ecbaf7b478d98abb951b7b4b45260a17
+elementpath==5.0.0 \
+    --hash=sha256:1e4735400e5cccba26f290144519dd64b3ed587e2daf185ae98129e9bf04c98a \
+    --hash=sha256:932ff1087120eaddf38bc82c6345d547cd29b32c293718cbdd36485c704df861
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   xmlschema
