@@ -358,9 +358,9 @@ yq==3.4.3 \
     # via -r requirements-build-added-manually.in
 
 # The following packages are considered to be unsafe in a requirements file:
-setuptools==69.0.2 \
-    --hash=sha256:1e8fdff6797d3865f37397be788a4e3cba233608e9b509382a2777d25ebde7f2 \
-    --hash=sha256:735896e78a4742605974de002ac60562d286fa8051a7e2299445e8e8fbb01aa6
+setuptools==80.2.0 \
+    --hash=sha256:16a390b41627e1455567193435e7cafa9101803ffaa2fdd9ecd0af098301981d \
+    --hash=sha256:5f982284ad5d644764e1985baca205e235651b55f9a7ea8d46878d37104aa5e5
     # via
     #   -r requirements-build.in
     #   setuptools-rust

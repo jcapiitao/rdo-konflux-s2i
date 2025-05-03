@@ -2382,9 +2382,9 @@ yappi==1.6.10 \
     #   oslo-service
 
 # The following packages are considered to be unsafe in a requirements file:
-setuptools==75.6.0 \
-    --hash=sha256:8199222558df7c86216af4f84c30e9b34a61d8ba19366cc914424cdbd28252f6 \
-    --hash=sha256:ce74b49e8f7110f9bf04883b730f4765b774ef3ef28f722cce7c273d253aaf7d
+setuptools==80.2.0 \
+    --hash=sha256:16a390b41627e1455567193435e7cafa9101803ffaa2fdd9ecd0af098301981d \
+    --hash=sha256:5f982284ad5d644764e1985baca205e235651b55f9a7ea8d46878d37104aa5e5
     # via
     #   ncclient
     #   paste
