@@ -1132,7 +1132,7 @@ oslo-config==9.7.0 \
     #   pycadf
     #   python-keystoneclient
     #   python-manilaclient
-oslo-context==5.7.0 \
+oslo-context==6.0.0 \
     --hash=sha256:398c460b9cf7cb397ede7962223e4b88078fb2fbc53665a47a34e1b28890f4ce \
     --hash=sha256:c4a01bff7fde263f666227f5989061f6135e373e65bd30bdb3ecebcc1029da34
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.context==6.0.0 \
+    --hash=sha256:151e8228982d3885ed3fed288e8cddb26f894fb40cb8132129fa9e5b3e0ef0bd \
+    --hash=sha256:fe0889a64441d3c76483e3696700e423ec3fc1865c15217b9c977204d8365c2d
