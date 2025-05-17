@@ -1274,7 +1274,7 @@ oslo-upgradecheck==2.4.0 \
     # via
     #   -c https://raw.githubusercontent.com/openstack/requirements/refs/heads/master/upper-constraints.txt
     #   keystone
-oslo-utils==8.0.0 \
+oslo-utils==9.0.0 \
     --hash=sha256:906fcf1c86f671f224c1925b2a8d375a0539143fb6158b13e202a79dd8e6c694 \
     --hash=sha256:a1a124aa6718e3c2d833c0b53543c90d41df72550eb5ac80f8175d78a9556cb3
     # via
@@ -2390,3 +2390,6 @@ setuptools==75.6.0 \
     #   paste
     #   pecan
     #   testtools
+oslo.utils==9.0.0 \
+    --hash=sha256:063ab81f50d261f45e1ffa22286025fda88bb5a49dd482528eb03268afc4303a \
+    --hash=sha256:d45a1b90ea1496589562d38fe843fda7fa247f9a7e61784885991d20fb663a43
